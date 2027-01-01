@@ -1,0 +1,38 @@
+# ============================================================
+# 斗鱼 App 去广告规则集（Bettbox / mihomo 内核）
+# 类型：rule-provider，behavior: classical，format: yaml
+# 用法：见同目录 bettbox-douyu-rules.yaml 里的「方式 B」
+#
+# 说明：
+#  - 只收录斗鱼自有的广告/推广/统计域名，不包含穿山甲、优量汇等第三方
+#    SDK 域名（那些已由 AWAvenue 覆盖，且整段拦截容易造成 SDK 等待超时、
+#    进直播间变慢）。
+#  - 每个域名均经 DNS 解析确认存在。
+# ============================================================
+payload:
+  # ---- 广告投放 / RTB / DSP ----
+  - DOMAIN-SUFFIX,ad.douyu.com
+  - DOMAIN-SUFFIX,ads.douyu.com
+  - DOMAIN-SUFFIX,dsp.douyu.com
+  - DOMAIN-SUFFIX,ad.douyu.tv
+  - DOMAIN-SUFFIX,ads.douyu.tv
+  - DOMAIN-SUFFIX,rtbapi.douyucdn.cn
+
+  # ---- 游戏中心 / 活动推广 ----
+  - DOMAIN-SUFFIX,wan.douyu.com
+  - DOMAIN-SUFFIX,bjfesdk.douyucdn.cn
+
+  # ---- 统计 / 埋点 / 推送 ----
+  # 若发现消息通知异常，可注释掉 msg.douyu.com
+  - DOMAIN-SUFFIX,msg.douyu.com
+  - DOMAIN-SUFFIX,dotcounter.douyucdn.cn
+  - DOMAIN-SUFFIX,dotserver.douyucdn.cn
+  - DOMAIN-SUFFIX,dotcounter.douyutv.com
+
+  # ---- 可选：以下域名可能误伤正常功能，默认不启用，按需取消注释 ----
+  # 点播/回看封面与分类（ADgk 对 vod-index、dycatr、vod-cover 有放行例外，整域拦截可能影响封面）
+  # - DOMAIN-SUFFIX,cs-op.douyucdn.cn
+  # 鱼吧图片
+  # - DOMAIN-SUFFIX,club-img.douyucdn.cn
+  # 礼物图标等静态资源
+  # - DOMAIN-SUFFIX,gift.douyucdn.cn
