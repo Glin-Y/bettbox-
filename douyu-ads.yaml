@@ -1,7 +1,7 @@
 # ============================================================
 # 斗鱼 App 去广告规则集（Bettbox / mihomo 内核）
 # 类型：rule-provider，behavior: classical，format: yaml
-# 用法：见同目录 bettbox-douyu-rules.yaml 里的「方式 B」
+# 用法：见仓库 README.md 中的 Bettbox 配置
 #
 # 说明：
 #  - 只收录斗鱼自有的广告/推广/统计域名，不包含穿山甲、优量汇等第三方
