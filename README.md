@@ -9,6 +9,21 @@
 - jsDelivr 备用（国内更稳）：
   `https://cdn.jsdelivr.net/gh/Glin-Y/bettbox-@main/douyu-ads.yaml`
 
+AdGuard 格式：
+
+- GitHub Raw：
+  `https://raw.githubusercontent.com/Glin-Y/bettbox-/main/douyu-ads-adguard.txt`
+- jsDelivr 备用：
+  `https://cdn.jsdelivr.net/gh/Glin-Y/bettbox-@main/douyu-ads-adguard.txt`
+
+## AdGuard 使用
+
+AdGuard 安卓版：设置 → 过滤器 → 自定义过滤器 → 添加自定义过滤器，粘贴上面的 AdGuard 订阅地址。
+
+AdGuard Home / AdGuard DNS：过滤器 → DNS 封锁清单 → 添加封锁清单，粘贴同一地址。
+
+规则集里已用 `@@||域名^` 放行 4 个 P2P 直播加速域名，配合 AWAvenue 等规则集使用时不会误拦导致进房变慢。
+
 ## Bettbox 配置
 
 在配置文件中加入：
