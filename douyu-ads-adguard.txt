@@ -1,0 +1,36 @@
+! Title: 斗鱼 App 去广告规则 (Douyu Ads)
+! Description: 适用于 Bettbox / AdGuard 的斗鱼 App 去广告规则，拦截斗鱼自有广告、推广与统计域名，放行 P2P 直播加速域名
+! Homepage: https://github.com/Glin-Y/bettbox-
+! Version: 2027-01-01
+! Expires: 7 days
+!
+! ---- 放行斗鱼 P2P 直播加速域名 ----
+! AWAvenue 等规则集会把下面 4 个域名当广告拦截，导致进直播间变慢
+@@||dyp2p-ali.douyucdn.cn^
+@@||dyp2p-hw.douyucdn.cn^
+@@||p2pchunk-table.douyucdn.cn^
+@@||p2plive-ali.douyucdn.cn^
+!
+! ---- 广告投放 / RTB / DSP ----
+||ad.douyu.com^
+||ads.douyu.com^
+||dsp.douyu.com^
+||ad.douyu.tv^
+||ads.douyu.tv^
+||rtbapi.douyucdn.cn^
+!
+! ---- 游戏中心 / 活动推广 ----
+||wan.douyu.com^
+||bjfesdk.douyucdn.cn^
+!
+! ---- 统计 / 埋点 / 推送 ----
+! 若发现消息通知异常，在行首加 ! 注释掉 msg.douyu.com
+||msg.douyu.com^
+||dotcounter.douyucdn.cn^
+||dotserver.douyucdn.cn^
+||dotcounter.douyutv.com^
+!
+! ---- 可选：可能误伤正常功能，默认注释，按需去掉行首的 ! ----
+! ||cs-op.douyucdn.cn^
+! ||club-img.douyucdn.cn^
+! ||gift.douyucdn.cn^
